@@ -1,6 +1,7 @@
 # AI Content Generator
 
 A modern, responsive web application that allows users to generate different types of content (Social Media Captions, Blog Ideas, etc.) using the Google Gemini API.
+<img width="1920" height="1086" alt="image" src="https://github.com/user-attachments/assets/f0fc7e55-74fa-472f-815f-59933dda4316" />
 
 ## Features
 
